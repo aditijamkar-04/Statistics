@@ -1,4 +1,4 @@
-# 📊 Statistics with Python | Data Analysis & Statistical Testing
+# 📊 Statistics 
 
 
 
